@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.env
+.env.*
+rag/store.json
+pdfs/*.pdf
+llm-judge/rag_answers.csv

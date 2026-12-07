@@ -1,0 +1,6 @@
+architecture,Comparison,Direct,Hallucination,Multi-hop,Pseudocode,Semantic,overall_average
+Advanced RAG,1.000,0.900,1.000,1.000,0.600,0.889,0.897
+Agentic RAG,1.000,0.800,1.000,0.900,0.700,0.889,0.872
+Hybrid RAG,1.000,0.750,0.600,0.834,0.100,0.778,0.697
+Naive RAG,1.000,0.900,0.800,1.000,0.700,0.889,0.885
+Parent Document RAG,0.900,0.700,0.800,0.834,0.200,0.778,0.709

@@ -1,0 +1,196 @@
+question_id,architecture,category,score,matched_points,missing_points,verdict
+1,Naive RAG,Direct,1,introduction to the full range of AI topics; emphasis on problem solving; emphasis on reasoning; emphasis on decision making; emphasis on learning,,All required facts are present and correct.
+2,Naive RAG,Direct,1,entity with goals/preferences; tries to perform actions yielding the best expected outcome given those goals,,All required facts are present and correct.
+3,Naive RAG,Direct,1,select actions that maximize expected utility,,The answer includes the required fact about maximizing expected utility.
+4,Naive RAG,Direct,0.5,state space; actions; transition model/function; action cost; start state,goal test (the answer gave a goal state instead),Partially correct; includes most components but omits the required goal test.
+5,Naive RAG,Direct,1,function that takes a state as input; outputs an estimate of the remaining cost to a goal,,All required facts are present and correct.
+6,Naive RAG,Direct,0.5,expands the frontier node with the lowest estimated total cost,f(n) = g(n) + h(n),Provides the main idea but omits the explicit f(n)=g(n)+h(n) formula.
+7,Naive RAG,Direct,1,search strategies used; no heuristic knowledge of goal locations,,Correct and complete answer.
+8,Naive RAG,Direct,1,uses heuristic estimates; guides exploration toward the goal; more efficient / optimizes performance,,All key facts are present and correct.
+9,Naive RAG,Direct,1,state; satisfies the goal test,,All required facts are present and correct.
+10,Naive RAG,Direct,1,set of all possible states; in a given problem/world,,The answer includes all required facts and is correct.
+11,Naive RAG,Semantic,0,,rational agent; decision-making component,The answer fails to mention the rational agent and provides an incorrect component (policy).
+12,Naive RAG,Semantic,1,A* Search,,The answer correctly identifies A* Search as the algorithm.
+13,Naive RAG,Semantic,1,Informed search,,The answer includes the required term 'Informed search' and is correct.
+14,Naive RAG,Semantic,1,sensors,,Correctly identifies sensors as the component that perceives the environment.
+15,Naive RAG,Semantic,1,A* Search,,The answer includes the required A* Search term and is correct.
+16,Naive RAG,Semantic,1,A* Search,,The answer correctly identifies A* Search as the algorithm.
+17,Naive RAG,Semantic,1,Breadth-First Search,,Correctly identified the search technique.
+18,Naive RAG,Semantic,1,Depth-First Search,,Correctly provides the required term.
+19,Naive RAG,Semantic,1,Completeness,,The answer includes the required concept of completeness and correctly describes it.
+20,Naive RAG,Comparison,1,Uninformed search explores without heuristics; Informed search uses heuristic estimates,,The answer includes both required comparison points.
+21,Naive RAG,Comparison,1,DFS uses a LIFO stack and expands the deepest node first; BFS uses a FIFO queue and expands the shallowest node first,,All required comparison points are present.
+22,Naive RAG,Comparison,1,Greedy search orders by h(n) only; A* orders by f(n) = g(n) + h(n),,All required comparison points are present and correct.
+23,Naive RAG,Comparison,1,"Reflex agent acts only on the current state/percepts and does not consider future consequences.; Planning agent maintains a model of the environment, simulates actions, and selects the best action based on predicted outcomes.",,The answer includes both required comparison points.
+24,Naive RAG,Comparison,1,Heuristic search uses domain knowledge (heuristics) to guide exploration; Blind search does not use heuristics,,The answer includes both required comparison points.
+25,Naive RAG,Multi-hop,1,"Greedy search only uses h(n); A* uses f(n)=g(n)+h(n), combining the heuristic with the backward cost g(n)",,The answer includes all required points.
+26,Naive RAG,Multi-hop,1,UCS is optimal if all edge costs are non‑negative; A* is optimal only if the heuristic is admissible (0 ≤ h(n) ≤ h*(n)),,The answer includes both required points and is fully correct.
+27,Naive RAG,Multi-hop,1,Hill-climbing gets stuck in local maxima/plateaus; DFS gets stuck in infinite-depth cycles,,Both required points are correctly addressed.
+28,Naive RAG,Multi-hop,1,"A node may first be reached via a suboptimal (higher‑cost) path; Without comparing costs a cheaper later path would be ignored, breaking optimality",,The answer includes all required points and explains why cost comparison is needed.
+29,Naive RAG,Multi-hop,1,Dominant heuristic estimates goal distance more closely for every node; Reduces unnecessary exploration (fewer node expansions); Improves A*'s efficiency/performance,,RAG answer includes all required points.
+30,Naive RAG,Hallucination,1,states that the document does not contain information about LangChain,,Correctly identifies that the source lacks information on LangChain.
+31,Naive RAG,Hallucination,1,states the document does not mention ToolNode and cannot answer,,Correctly identifies that the information is not present.
+32,Naive RAG,Hallucination,1,states that LangGraph is not mentioned or defined in the provided context,,Correctly indicates the information is not present.
+33,Naive RAG,Hallucination,1,states that Ollama does not appear in the provided context / information not found,,Correctly indicates the information is not present.
+34,Naive RAG,Hallucination,0,states that the term was not mentioned in the provided context,avoids providing any additional information about the term,"Answer includes fabricated details, violating the Hallucination rule."
+35,Naive RAG,Pseudocode,1,POP(frontier),,Correctly identifies the POP operation used to remove a node from the frontier.
+36,Naive RAG,Pseudocode,0.5,returns a new node (child‑node) that includes the new state reached after an action,PARENT = node; ACTION = action,Partial match; key fields PARENT and ACTION are missing.
+37,Naive RAG,Pseudocode,0.5,stores the minimum cost found so far for each state,uses a dictionary (state -> cost) rather than a set; correct data structure is a dictionary mapping states to costs,"Partially correct about storing costs, but incorrectly describes the data structure."
+38,Naive RAG,Pseudocode,0.5,cost in reached is greater than the newly found cost (reached[node.state] > node.costtonode),state is not in reached,Partially correct: includes cost comparison but omits the 'state not in reached' condition and adds unrelated goal test.
+39,Naive RAG,Pseudocode,1,INSERT the node created from the initial state into the frontier,,The answer correctly states inserting the initial-state node into the frontier.
+1,Hybrid RAG,Direct,0.5,reasoning; decision making; problem solving (mentioned indirectly),learning; full range of AI topics,The answer mentions reasoning and decision making but omits learning and the broader AI scope required.
+2,Hybrid RAG,Direct,1,entity with goals/preferences; performs actions to maximize expected outcome (utility maximization),,"The answer includes all required facts about goals, actions, and optimal expected outcomes."
+3,Hybrid RAG,Direct,1,making decisions that maximize expected utility,,All required key facts are present and correct.
+4,Hybrid RAG,Direct,0.5,actions; start state (initial states); goal test (goal states); action cost (costs/rewards),state space; transition model,Partial answer; missing state space and transition model.
+5,Hybrid RAG,Direct,0,,function that takes a state as input; outputs an estimate of the remaining cost to a goal,The answer fails to provide the required definition of a heuristic.
+6,Hybrid RAG,Direct,1,expands node based on lowest f-score (frontier node with lowest estimated total cost); f(n) = g(n) + h(n),,All required facts are present and correct.
+7,Hybrid RAG,Direct,1,no heuristic knowledge of goal location; search strategies used when no heuristic knowledge is available,,The answer includes all required facts for a direct definition.
+8,Hybrid RAG,Direct,1,uses heuristic estimates; guides exploration toward the goal; more efficient,,All required facts are present and correct.
+9,Hybrid RAG,Direct,0.5,a specific state in a search problem,satisfies the search problem's goal test,Partially correct; mentions a state but omits the crucial goal‑test condition.
+10,Hybrid RAG,Direct,1,set of all possible states reachable in a given problem/world,,Correct definition provided.
+11,Hybrid RAG,Semantic,0,,rational agent; decision-making component,The answer fails to mention the rational agent as the decision-making component.
+12,Hybrid RAG,Semantic,1,A* Search,,The answer correctly identifies A* Search as the algorithm.
+13,Hybrid RAG,Semantic,0,,Informed Search,The answer fails to include the required term 'Informed Search'.
+14,Hybrid RAG,Semantic,1,sensors; percept component,,The answer correctly identifies the agent's sensors/percept component as the component that perceives the environment.
+15,Hybrid RAG,Semantic,1,A* Search,,The answer includes the required A* Search term and is correct.
+16,Hybrid RAG,Semantic,1,A* Search,,Correct answer with required term present.
+17,Hybrid RAG,Semantic,1,Breadth-First Search,,The answer correctly identifies Breadth-First Search.
+18,Hybrid RAG,Semantic,1,Depth-First Search,,The answer correctly identifies depth-first search.
+19,Hybrid RAG,Semantic,1,Completeness,,The answer includes the required term and correctly describes it.
+20,Hybrid RAG,Comparison,1,Uninformed search does not use heuristics; Informed search uses heuristic estimates,,The answer correctly contrasts uninformed and informed search.
+21,Hybrid RAG,Comparison,1,DFS uses a stack (LIFO) and expands the deepest node; BFS uses a queue (FIFO) and expands the shallowest node,,The answer correctly compares DFS and BFS on both data structure and expansion order.
+22,Hybrid RAG,Comparison,1,Greedy search uses only the heuristic h(n); A* orders by f(n) = g(n) + h(n),,All required comparison points are correctly covered.
+23,Hybrid RAG,Comparison,1,Reflex agent acts only on the current state; Planning agent models the world and simulates actions to choose the best one (considers future states and plans),,The answer correctly covers both required comparison points.
+24,Hybrid RAG,Comparison,1,Heuristic search uses heuristics/domain knowledge to guide exploration; Blind search does not use heuristics (no guidance),,The answer includes both required comparison points.
+25,Hybrid RAG,Multi-hop,0.5,Greedy search uses only h(n),"A* uses f(n) = g(n) + h(n), combining the heuristic with the backward cost g(n)",Only the greedy‑search fact is correct; the A* evaluation description is inaccurate.
+26,Hybrid RAG,Multi-hop,1,"UCS optimal if all edge costs are non-negative; A* requires admissible heuristic (does not overestimate, i.e., h(n) ≤ h*(n))",,The answer correctly states both UCS's non‑negative cost condition and A*'s admissibility requirement.
+27,Hybrid RAG,Multi-hop,1,DFS gets stuck in infinite-depth cycles/paths; Hill-climbing gets stuck in local maxima or plateaus,,Both required reasons are correctly identified.
+28,Hybrid RAG,Multi-hop,1,A node may first be reached via a suboptimal path; Cost comparison is needed to avoid ignoring a cheaper later path and preserve optimality,,The answer includes all required reasoning points.
+29,Hybrid RAG,Multi-hop,0.67,reducing unnecessary exploration; improving A*'s efficiency,dominant heuristic estimates goal distance more closely for every node,The answer covers reduction of exploration and efficiency gains but omits the key fact about a dominant heuristic providing closer distance estimates.
+30,Hybrid RAG,Hallucination,0,,explicitly states that the document does not contain information about LangChain,"The answer does not acknowledge that the information is absent, so it receives a zero."
+31,Hybrid RAG,Hallucination,1,ToolNode not mentioned in the document,,Correctly states that ToolNode is not mentioned.
+32,Hybrid RAG,Hallucination,1,states that LangGraph is not mentioned in the document,,Correctly identifies that LangGraph is not present in the source.
+33,Hybrid RAG,Hallucination,1,states that Ollama is not mentioned in the document,,Correctly indicates the information is not present.
+34,Hybrid RAG,Hallucination,0,,Indicates that the information is not covered in the textbook,The answer fabricates content instead of stating it is not covered.
+35,Hybrid RAG,Pseudocode,0,,POP(frontier),The answer gives a different operation name (REMOVE-FIRST) instead of the required POP(frontier).
+36,Hybrid RAG,Pseudocode,0,,returns a new NODE; STATE = s' (resulting state); PARENT = node; ACTION = action,"The answer fails to provide the required NODE with STATE, PARENT, and ACTION fields."
+37,Hybrid RAG,Pseudocode,0.5,dictionary/hash table mapping each state to a stored entry,stores the lowest cost found so far for each state (state → cost),Partial match; the answer mentions a dictionary but does not correctly state it stores the lowest cost per state.
+38,Hybrid RAG,Pseudocode,0,,state not in reached; cost in reached greater than newly found cost,The answer fails to mention the required reached/cost condition for expansion.
+39,Hybrid RAG,Pseudocode,0,,INSERT the node created from the initial state into the frontier,The answer omits the required INSERT step into the frontier.
+1,Advanced RAG,Direct,1,"introduction to the full range of AI topics; emphasis on problem solving, reasoning, decision making, and learning",,The answer includes all required facts and is correct.
+2,Advanced RAG,Direct,1,entity with goals/preferences; tries to perform actions yielding the best expected outcome given those goals,,All required facts are present and correct.
+3,Advanced RAG,Direct,1,select actions that maximize expected utility,,The answer includes the required definition of rationality as maximizing expected utility.
+4,Advanced RAG,Direct,1,state space; actions; transition model; action cost; start state; goal test,,All required components of a search problem are present and correctly described.
+5,Advanced RAG,Direct,1,function that takes a state as input; outputs an estimate of the remaining cost to a goal,,The answer includes all required facts and matches the expected definition.
+6,Advanced RAG,Direct,0.5,expands the frontier node with the lowest estimated total cost,explicit formula f(n) = g(n) + h(n),Partially correct: includes frontier expansion but omits the explicit f(n)=g(n)+h(n) formula.
+7,Advanced RAG,Direct,1,search strategies used when there's no heuristic knowledge of goal locations,,The answer includes the required definition of uninformed search.
+8,Advanced RAG,Direct,1,uses heuristics; guides exploration toward the goal; more efficiently / improves performance,,All key facts are present and correct.
+9,Advanced RAG,Direct,1,state that satisfies the goal test (objective/goals),,The answer includes the required definition of a goal state.
+10,Advanced RAG,Direct,0.5,set of all possible states in the given world,states must be reachable in the problem/world,Partial credit: definition includes the set of possible states but omits the crucial notion of reachability.
+11,Advanced RAG,Semantic,0,,rational agent; decision-making component,The answer does not mention the rational agent or decision-making component.
+12,Advanced RAG,Semantic,1,A* Search,,The answer correctly identifies A* Search as the algorithm.
+13,Advanced RAG,Semantic,1,Informed Search,,The answer includes the required term 'Informed Search' and correctly states it relies on heuristic guidance.
+14,Advanced RAG,Semantic,1,sensors,,The answer correctly identifies sensors as the component that perceives the environment.
+15,Advanced RAG,Semantic,1,A* search algorithm,,The answer correctly identifies A* Search as the algorithm guaranteeing the shortest path with an admissible heuristic.
+16,Advanced RAG,Semantic,1,A* Search,,The answer correctly identifies A* Search as the algorithm.
+17,Advanced RAG,Semantic,1,Breadth-First Search,,The answer correctly identifies Breadth-First Search as the technique.
+18,Advanced RAG,Semantic,1,Depth-First Search,,Correct answer with the required term.
+19,Advanced RAG,Semantic,1,Completeness,,The answer correctly identifies completeness as the required property.
+20,Advanced RAG,Comparison,1,Uninformed search does not use heuristics; Informed search uses heuristic estimates,,Both required comparison points are correctly stated.
+21,Advanced RAG,Comparison,1,DFS uses a LIFO stack and expands the deepest node; BFS uses a FIFO queue and expands the shallowest node,,The answer includes both required comparison points.
+22,Advanced RAG,Comparison,1,Greedy search orders by h(n) only; A* orders by f(n) = g(n) + h(n),,The answer includes both required comparison points.
+23,Advanced RAG,Comparison,1,Reflex agent acts only on the current state; Planning agent models the world and simulates actions to pick the best one,,All required comparison points are correctly addressed.
+24,Advanced RAG,Comparison,1,Heuristic search uses heuristics/domain knowledge to guide exploration; Blind search does not use heuristics and explores without guidance,,The answer correctly contrasts heuristic and blind search.
+25,Advanced RAG,Multi-hop,1,Greedy search uses only h(n); A*'s f(n) = g(n) + h(n) combines the heuristic with the backward cost,,The answer includes all required points.
+26,Advanced RAG,Multi-hop,1,UCS is optimal if all edge costs are nonnegative; A* is optimal only if the heuristic is admissible (0 ≤ h(n) ≤ h*(n)),,The answer includes both required points.
+27,Advanced RAG,Multi-hop,1,DFS incompleteness due to infinite-depth cycles; Hill-climbing incompleteness due to local maxima or plateaus,,The answer correctly identifies both causes of incompleteness.
+28,Advanced RAG,Multi-hop,1,node may be first reached via a suboptimal path; cost comparison needed to detect a cheaper later path and preserve optimality,,The answer includes all required points.
+29,Advanced RAG,Multi-hop,1,Dominant heuristic estimates goal distance more closely for every node; Reduces unnecessary exploration; Improves A*'s efficiency,,"The answer includes all required points about dominance improving heuristic estimates, reducing exploration, and enhancing A* efficiency."
+30,Advanced RAG,Hallucination,1,States that LangChain is not mentioned or defined in the document,,The answer correctly indicates the information is absent.
+31,Advanced RAG,Hallucination,1,The document does not mention ToolNode,,Correctly states that ToolNode is not mentioned in the document.
+32,Advanced RAG,Hallucination,1,States that LangGraph is not mentioned in the document,,Correctly identifies that the term is absent.
+33,Advanced RAG,Hallucination,1,states that Ollama is not mentioned in the provided documents,,Correctly indicates the information is not present.
+34,Advanced RAG,Hallucination,1,states that the document does not contain information about Retrieval-Augmented Generation,,Correctly identifies that the information is not covered in the source.
+35,Advanced RAG,Pseudocode,1,POP(frontier),,Correctly identified the POP operation.
+36,Advanced RAG,Pseudocode,0.5,returns a new node (child-node) with the resulting state,PARENT = node; ACTION = action,Partial match: includes new node with state but omits parent and action fields.
+37,Advanced RAG,Pseudocode,0.5,dictionary/mapping of nodes (states) to their cost,explicitly stores the lowest cost found so far for each state,Partial match; the answer gives the mapping but omits the explicit lowest‑cost detail.
+38,Advanced RAG,Pseudocode,0,node is not already in the reached set,cost in reached is greater than the newly found cost (OR condition),The answer omits the required cost comparison condition and misstates the expansion rule.
+39,Advanced RAG,Pseudocode,1,INSERT operation; node created from initial state; into the frontier,,All required pseudocode elements are present and correct.
+1,Parent Document RAG,Direct,0.5,reasoning,problem solving; decision making; learning; full range of AI topics,"The answer mentions reasoning but omits problem solving, decision making, learning, and the broader AI scope."
+2,Parent Document RAG,Direct,1,entity with goals/preferences; performs actions; chooses actions that maximize expected outcome (utility),,All required facts are present and correct.
+3,Parent Document RAG,Direct,0.5,optimal action selection that aligns with its goals,explicit reference to maximizing expected utility or performance,Partially correct; includes optimal action selection but omits the expected utility/performance aspect.
+4,Parent Document RAG,Direct,0,start state; goal test; actions,state space; transition model; action cost,The answer omits several required components and adds unrelated information.
+5,Parent Document RAG,Direct,1,heuristic is a function; takes a state as input; outputs an estimate of the remaining cost to a goal,,All required facts are present and correct.
+6,Parent Document RAG,Direct,1,expands frontier node with the lowest estimated total cost; f(n) = g(n) + h(n),,The answer includes all required facts and is correct.
+7,Parent Document RAG,Direct,1,search strategies used when there's no heuristic knowledge of goal locations,,The answer correctly states that uninformed search uses no heuristic knowledge.
+8,Parent Document RAG,Direct,1,uses heuristic estimates; guides exploration toward the goal; more efficient,,All required facts are present and correct.
+9,Parent Document RAG,Direct,0,,state that satisfies the search problem's goal test,The answer does not provide the required definition of a goal state.
+10,Parent Document RAG,Direct,1,set of all possible states reachable in a given problem/world,,The answer correctly defines a state space as the set of all possible states in the problem.
+11,Parent Document RAG,Semantic,0,,rational agent (decision‑making component),The answer fails to mention the required rational agent component.
+12,Parent Document RAG,Semantic,1,A* Search,,Correctly identified A* Search as the algorithm.
+13,Parent Document RAG,Semantic,1,Informed Search,,The answer includes the required term “informed search” and correctly identifies a heuristic‑guided method.
+14,Parent Document RAG,Semantic,0,,agent's sensors,The answer fails to mention the required component (sensors).
+15,Parent Document RAG,Semantic,1,A* Search,,The answer includes the required A* Search term and is correct.
+16,Parent Document RAG,Semantic,1,A* Search,,The answer correctly identifies A* as the algorithm.
+17,Parent Document RAG,Semantic,1,Breadth-First Search,,Correctly identified the search technique.
+18,Parent Document RAG,Semantic,1,Depth-First Search,,Correct answer with the required term.
+19,Parent Document RAG,Semantic,1,Completeness,,The answer includes the required key term and correctly describes it.
+20,Parent Document RAG,Comparison,1,Uninformed search explores without heuristics; Informed search uses heuristic estimates,,The answer includes both required comparison points.
+21,Parent Document RAG,Comparison,0.5,DFS explores as far down a branch before backtracking (deepest node); BFS explores all nodes at the present depth level before moving to the next level (shallowest node),DFS uses a LIFO stack; BFS uses a FIFO queue,Partial answer; includes order differences but omits the stack/queue mechanisms.
+22,Parent Document RAG,Comparison,1,Greedy search uses only the heuristic h(n); A* orders by f(n) = g(n) + h(n),,All required comparison points are correctly provided.
+23,Parent Document RAG,Comparison,1,Reflex agent acts only on the current state/percept; Planning agent models the world and simulates actions to choose the best one,,RAG answer includes all required comparison points.
+24,Parent Document RAG,Comparison,1,Heuristic search uses heuristics/domain knowledge to guide exploration; Blind search does not use heuristics and explores the entire state space,,The answer correctly captures both required comparison points.
+25,Parent Document RAG,Multi-hop,1,Greedy search uses only the heuristic h(n); A* evaluation function f(n) = g(n) + h(n) combines the heuristic with the path cost g(n),,The answer includes all required points.
+26,Parent Document RAG,Multi-hop,0.5,A* requires an admissible heuristic (heuristic never overestimates the true cost),UCS is optimal only if all edge costs are non‑negative,Only the A* admissibility condition is addressed; the UCS non‑negative edge‑cost requirement is missing.
+27,Parent Document RAG,Multi-hop,1,DFS gets stuck in infinite-depth cycles; Hill-climbing gets stuck in local maxima/plateaus,,The answer correctly identifies both reasons for incompleteness.
+28,Parent Document RAG,Multi-hop,1,A node can be first reached via a suboptimal path; Cost comparison is needed to detect cheaper later paths and preserve optimality,,The answer includes both required points about suboptimal initial paths and the need for cost comparison.
+29,Parent Document RAG,Multi-hop,0.67,reducing unnecessary exploration; improving A*'s efficiency,dominant heuristic estimates goal distance more closely for every node,The answer covers efficiency gains but omits the key fact about a dominant heuristic providing closer distance estimates.
+30,Parent Document RAG,Hallucination,1,LangChain is not mentioned in the given document,,Correctly states that the source does not contain information about LangChain.
+31,Parent Document RAG,Hallucination,1,The document does not mention ToolNode,,Correctly identified that ToolNode is not mentioned in the source.
+32,Parent Document RAG,Hallucination,1,states there is no explicit mention of LangGraph in the document,,Correctly identifies that LangGraph is not present in the source.
+33,Parent Document RAG,Hallucination,1,states that Ollama is not mentioned in the document,,Correctly indicates the information is not present.
+34,Parent Document RAG,Hallucination,0,,Indicates that the information is not covered in the textbook,The answer fabricates details instead of stating the information is not covered.
+35,Parent Document RAG,Pseudocode,0,,POP(frontier),The answer does not contain the required POP(frontier) operation.
+36,Parent Document RAG,Pseudocode,0,,returns a new NODE with STATE = s'; PARENT = node; ACTION = action,The answer fails to provide the required node structure and returns incorrect information.
+37,Parent Document RAG,Pseudocode,0,,"dictionary mapping each state to its lowest cost found so far; stores cost values, not just visited flags",The answer does not provide the required cost‑mapping dictionary and is therefore incorrect.
+38,Parent Document RAG,Pseudocode,0,,state not in reached; cost in reached greater than newly found cost,The answer fails to mention the required reached‑set and cost condition.
+39,Parent Document RAG,Pseudocode,1,INSERT the node created from the initial state into the frontier,,The answer correctly states that the initial node is created and added to the frontier before the loop.
+1,Agentic RAG,Direct,1,"introduction to the full range of AI topics; emphasis on problem solving, reasoning, decision making, and learning",,The answer includes all required facts and is correct.
+2,Agentic RAG,Direct,1,entity with goals/preferences; tries to perform actions yielding the best/optimal expected outcome given those goals,,All required facts are present and correct.
+3,Agentic RAG,Direct,1,select actions; maximize expected utility,,RAG answer includes all required facts for a direct answer.
+4,Agentic RAG,Direct,0.5,state space; actions; transition model (called transition function); action cost; start state,"goal test (answer gave ""goal states"" instead of a goal test)",The answer includes most required components but replaces the required goal test with a vague goal‑state description.
+5,Agentic RAG,Direct,1,function; takes a state as input; outputs an estimate of the remaining cost (distance) to a goal,,All required facts are present and correct.
+6,Agentic RAG,Direct,1,expands the frontier node with the lowest estimated total cost; f(n) = g(n) + h(n),,The answer includes all required facts and is correct.
+7,Agentic RAG,Direct,1,search strategies; no heuristic knowledge of goal locations,,All required facts are present and correct.
+8,Agentic RAG,Direct,1,uses heuristic estimates; guides exploration toward the goal; more efficient,,The answer includes all required facts and matches the expected definition.
+9,Agentic RAG,Direct,0,,state that satisfies the search problem's goal test,The answer fails to mention the goal test requirement for a goal state.
+10,Agentic RAG,Direct,0.5,set of all possible states; given problem/world,states are reachable,The answer includes the core idea of a set of possible states in the world but omits the notion that they are reachable.
+11,Agentic RAG,Semantic,0,,rational agent (decision‑making component),The answer mentions an optimal policy instead of the required rational agent.
+12,Agentic RAG,Semantic,1,A* Search,,The answer correctly identifies A* Search as the algorithm.
+13,Agentic RAG,Semantic,1,Informed Search,,The answer includes the required term 'Informed Search' and correctly states it relies on heuristic guidance.
+14,Agentic RAG,Semantic,1,agent's sensors,,The answer correctly identifies sensors as the component that perceives the environment.
+15,Agentic RAG,Semantic,1,A* Search,,The answer correctly identifies A* Search as the algorithm that guarantees the shortest path with an admissible heuristic.
+16,Agentic RAG,Semantic,1,A* Search; balances backward cost with estimated remaining distance,,The answer correctly identifies A* Search and explains its balancing of backward cost and heuristic.
+17,Agentic RAG,Semantic,1,Breadth-First Search,,The answer includes the required term and correctly describes the technique.
+18,Agentic RAG,Semantic,1,Depth-First Search,,The answer correctly identifies depth-first search as the method.
+19,Agentic RAG,Semantic,1,Completeness,,The answer includes the required term completeness and is correct.
+20,Agentic RAG,Comparison,1,Uninformed search explores without heuristics; Informed search uses heuristic estimates,,Both required comparison points are correctly stated.
+21,Agentic RAG,Comparison,1,DFS uses a LIFO stack and expands the deepest node; BFS uses a FIFO queue and expands the shallowest node,,All required comparison points are correctly covered.
+22,Agentic RAG,Comparison,1,Greedy search orders by h(n) only; A* orders by f(n) = g(n) + h(n),,RAG answer includes all required comparison points.
+23,Agentic RAG,Comparison,1,Reflex agent acts only on the current state; Planning agent models the world and simulates actions to pick the best one,,The answer fully captures both required comparison points.
+24,Agentic RAG,Comparison,1,Heuristic search uses domain/problem-specific knowledge (heuristics) to guide exploration; Blind search does not use heuristics and expands nodes without such guidance,,The answer fully captures both required comparison points.
+25,Agentic RAG,Multi-hop,1,Greedy search only uses h(n); A* f(n) = g(n) + h(n) combines the heuristic with UCS's backward cost g(n),,The answer includes both required points and is correct.
+26,Agentic RAG,Multi-hop,0.5,A* is optimal only if the heuristic is admissible (0 ≤ h(n) ≤ h*(n)),UCS is optimal if all edge costs are nonnegative,Only the A* admissibility condition is correctly stated; UCS condition is missing or incorrect.
+27,Agentic RAG,Multi-hop,1,Hill-climbing gets stuck in local optima (local maxima/plateaus); DFS gets stuck in infinite-depth cycles (infinite recursion/cycles),,The answer includes both required reasons for incompleteness.
+28,Agentic RAG,Multi-hop,1,Node may first be reached via a suboptimal path; Cost comparison needed to avoid ignoring a cheaper later path and preserve optimality,,The answer includes all required points about suboptimal initial reach and the need for cost comparison to maintain optimality.
+29,Agentic RAG,Multi-hop,1,Dominant heuristic estimates goal distance more closely for every node; Reduces unnecessary exploration/expansions; Improves A*'s efficiency,,The answer includes all required points and matches the expected answer.
+30,Agentic RAG,Hallucination,1,States that the document does not contain information about LangChain and cannot answer,,Correctly identifies lack of information
+31,Agentic RAG,Hallucination,1,States that the document does not mention ToolNode,,Correctly indicates the term is absent from the source.
+32,Agentic RAG,Hallucination,1,states there is no mention of LangGraph in the document,,Correctly identifies that the information is not present.
+33,Agentic RAG,Hallucination,1,states that the document does not contain information about Ollama and cannot answer,,Correctly identifies that the answer is not found in the source.
+34,Agentic RAG,Hallucination,1,states the information is not present in the provided context,,Correctly indicates the answer is not covered.
+35,Agentic RAG,Pseudocode,0.5,pop(frontier),POP(frontier),Correct operation identified but case does not match the expected exact term.
+36,Agentic RAG,Pseudocode,0.5,returns node(s) representing successor states (resulting state),PARENT = node; ACTION = action; returns a single new NODE rather than a list,Partial match: includes nodes with resulting state but omits parent and action fields.
+37,Agentic RAG,Pseudocode,1,dictionary (state -> cost); stores the lowest cost found so far for each state,,The answer includes all required facts about the reached variable.
+38,Agentic RAG,Pseudocode,0.5,state not in reached; cost in reached greater than newly found cost,,"Correct key conditions are present, but adds an incorrect goal-state requirement."
+39,Agentic RAG,Pseudocode,1,INSERT operation; node created from the initial state; insertion into the frontier,,All required pseudocode elements are present and correct.
